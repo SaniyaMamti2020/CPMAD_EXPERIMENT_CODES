@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "402625886111",
+    "project_id": "bulk-inventory",
+    "storage_bucket": "bulk-inventory.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402625886111:android:4350dd23935b27ade1afaa",
+        "android_client_info": {
+          "package_name": "build.gradle.kts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfkDE2ls_eGDIhXGqwi5TWnAyarYUmVvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402625886111:android:6fd6e00d4e8fe4b4e1afaa",
+        "android_client_info": {
+          "package_name": "com.example.bulk_inventory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfkDE2ls_eGDIhXGqwi5TWnAyarYUmVvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
